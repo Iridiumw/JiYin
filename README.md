@@ -1,6 +1,12 @@
 # 霁音 1.4
 
-给安卓手机设计的音乐软件。安装只需将 `JiYin-1.4.apk` 发到手机；操作步骤、限制和音源档案见同目录的「霁音-使用说明.html」。其余文件用于维护。
+给安卓手机设计的音乐软件。安装包与使用说明见下方「下载安装」；其余文件用于维护。
+
+## 下载安装
+
+打开 [Releases · 霁音 1.4.0](https://github.com/Iridiumw/JiYin/releases/tag/v1.4.0)，在 **Assets** 中下载 `JiYin-1.4.apk`（86,911 字节）。也可使用下载直链：<https://github.com/Iridiumw/JiYin/releases/download/v1.4.0/JiYin-1.4.apk>。
+
+安装步骤、限制与音源档案见仓库中的「霁音-使用说明.html」；同内容也可从 Release 的 `JiYin-1.4-guide.html` 下载后用浏览器离线打开。安卓 9 及以上可安装，首次安装需允许来源应用「安装未知应用」。
 
 ## 实现
 
