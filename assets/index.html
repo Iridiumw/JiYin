@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://*.hdslb.com https://*.music.126.net https://*.kugou.com data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; frame-src 'none'">
+<title>霁音</title><link rel="stylesheet" href="app.css"></head>
+<body>
+<main id="main"><header><b class="logo"><i data-i="note"></i></b><strong>霁音</strong><span class="en">JIYIN</span><button class="right icon" data-a="info" aria-label="使用帮助" data-i="info"></button></header>
+<form id="find"><i data-i="search"></i><input id="q" autocomplete="off" placeholder="歌名、歌手、BV 号或分享链接" type="search" maxlength="2000"><button class="icon" aria-label="搜索" data-i="arrow"></button></form>
+<div class="searchmodes" role="group" aria-label="搜索范围"><span>搜索范围</span><button data-a="scope" data-v="all" class="on">综合</button><button data-a="scope" data-v="songs">歌曲</button><button data-a="scope" data-v="artist">歌手</button></div>
+<section id="view"></section></main>
+<footer><div id="mini" hidden></div><nav id="nav"></nav></footer>
+<article id="full" hidden>
+<div class="rail"><button data-a="down" class="icon" data-i="down" aria-label="收起"></button><div class="switch"><button data-a="art">封面</button><button data-a="words">歌词</button></div><button data-a="more" class="icon" data-i="more" aria-label="更多"></button></div>
+<div id="center"><div id="cover"></div><div id="words" hidden><div id="lines"></div><div class="timing"><button data-a="early">提前 0.5s</button><button data-a="reset" id="offset"></button><button data-a="late">延后 0.5s</button></div></div></div>
+<div class="songinfo"><div class="flex"><div id="name" class="ellipsis"></div><div id="by" class="ellipsis"></div></div><button class="icon" id="heart" data-a="like" aria-label="喜欢"></button></div>
+<div id="hint" data-a="words"></div>
+<input type="range" min="0" max="100" value="0" id="seek" aria-label="播放进度">
+<div class="times"><span id="pos">0:00</span><span class="pills"><button data-a="source" id="source">音源</button><button data-a="match" id="provider">匹配歌词</button></span><span id="duration"></span></div>
+<div id="controls"><button class="icon" data-a="mode" id="mode" aria-label="切换循环模式"></button><button class="icon" data-a="prev" data-i="prev" aria-label="上一首"></button><button class="icon go" data-a="toggle" id="toggle" aria-label="播放或暂停"></button><button class="icon" data-a="next" data-i="next" aria-label="下一首"></button><button class="icon" data-a="queue" data-i="list" aria-label="队列"></button></div>
+</article>
+<div id="dim" hidden><aside><div class="handle"></div><div class="sheethead"><strong id="sheetname"></strong><button class="icon right" data-a="close" data-i="x" aria-label="关闭"></button></div><div id="sheet"></div></aside></div>
+<div id="toast" hidden></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,15 @@
+tools/
+out/*
+!out/v13-home.png
+!out/v13-final-cover.png
+!out/v13-final-lyrics.png
+!out/v13-final-source-sheet.png
+!out/source-bv-located.png
+private/
+*.apk
+*.idsig
+*.zip
+*.jks
+*.keystore
+.env
+node_modules/

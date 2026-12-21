@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 332" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2=".42" y2="1"><stop stop-color="#6444c5"/><stop offset=".6" stop-color="#ab8cf3"/><stop offset="1" stop-color="#f6bcdb"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#fffbe6"/><stop offset=".54" stop-color="#ffe8d7"/><stop offset=".55" stop-color="#ffdfd7" stop-opacity=".44"/><stop offset="1" stop-color="#ffcfef" stop-opacity="0"/></radialGradient>
+<linearGradient id="f"><stop stop-color="#503596"/><stop offset="1" stop-color="#a375d3"/></linearGradient>
+<linearGradient id="g"><stop stop-color="#4d3398" stop-opacity=".6"/><stop offset="1" stop-color="#592b96" stop-opacity="0"/></linearGradient>
+<path id="star" d="M0 -9Q0 0 7 0Q0 0 0 9Q0 0 -7 0Q0 0 0 -9Z"/>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#s)" d="M0 0H700V332H0Z"/>
+<circle cx="528" cy="144" r="141" fill="url(#sun)"/>
+<g stroke="#fff" stroke-opacity=".46" fill="none"><ellipse cx="528" cy="144" rx="138" ry="138"/><ellipse cx="528" cy="144" rx="101" ry="101"/><ellipse cx="528" cy="144" rx="220" ry="44" transform="rotate(-22 528 144)"/></g>
+<g fill="white"><use href="#star" x="357" y="88"/><use href="#star" x="618" y="62"/><use href="#star" x="425" y="32"/><use href="#star" x="655" y="156"/><circle cx="376" cy="123" r="3"/><circle cx="479" cy="49" r="2"/><circle cx="585" cy="25" r="2"/><circle cx="313" cy="51" r="2"/><circle cx="285" cy="158" r="2"/></g>
+<path fill="#ccb1f6" d="M0 230L198 204L288 220L365 193L407 205L455 189L489 197L579 163L613 176L700 147V332H0Z"/>
+<path fill="#a487e6" d="M0 220L214 247L342 211L392 214L450 229L481 212L521 207L600 185L633 191L700 166V332H0Z"/>
+<path fill="#ffdbe5" d="M0 234H700V332H0Z"/>
+<path fill="#d7a8ed" d="M0 237H439L367 243L564 249L390 253L615 261L362 267L547 276L394 283L667 286V332H0Z"/>
+<path fill="#8464cf" d="M700 198L629 206L544 230L605 235L525 238L700 248V198ZM0 159Q102 171 132 188T322 225L369 241L497 247L0 260Z"/>
+<path fill="url(#f)" d="M0 183Q124 194 253 239L310 262L407 274L220 279L0 310Z"/>
+<path fill="#65429f" d="M700 239L621 244L586 269L506 282L420 294L276 332H700Z"/>
+<path fill="#432979" d="M0 255Q137 255 222 299T526 332H0Z"/>
+<path fill="url(#g)" d="M0 0H460V332H0Z"/>
+<path filter="url(#n)" opacity=".12" d="M0 0H700V332H0Z"/>
+</svg>
