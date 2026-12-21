@@ -29,13 +29,13 @@ footer{text-align:center;font-size:12px;color:#8676a8;padding:12px}
 @media print{body{background:white}header{background:white;color:#412477}header a{color:inherit}header strong{color:#412477}article{padding:12px}aside{grid-template-columns:repeat(3,1fr)}figure img{box-shadow:none}h2,h3{break-after:avoid}li,aside,figure,tr{break-inside:avoid}}
 </style>
 <main><header>JIYIN &nbsp; / &nbsp; ANDROID &nbsp; 1.4
-<h1>霁音 · 使用说明</h1><p>为 vivo X300s · OriginOS 6 准备的个人音乐播放器</p>
+<h1>霁音 · 使用说明</h1><p>给安卓手机设计的音乐软件</p>
 <a href="#install">安装</a><a href="#listen">找歌</a><a href="#switch">换源</a><a href="#lrc">歌词</a><a href="#help">排障</a><a href="#source">音源档案</a></header>
 <article id="install"><h2>01　安装到手机</h2>
 <ol><li>把 <strong>JiYin-1.4.apk</strong> 通过 USB 文件传输或聊天工具发到手机，保存到「下载」文件夹。使用说明可单独复制到手机，用浏览器打开。若手机上装过 1.3 或更早的版本，直接安装即可覆盖升级，歌单、收藏与已选的音源会保留（需使用同一签名，勿先卸载旧版）。</li>
-<li>用手机自带的「文件管理」点开 APK，确认名称为「霁音」再安装。若提示当前来源无权安装，可在设置搜索「安装未知应用」，只为此次打开文件的应用临时授权，安装完成后关闭。无需关闭系统安全扫描。<a href="https://kefu.vivo.com.cn/robot/imgmsgData/7ef4d0ad04cb4909afbc039573246f87/index_1.html">vivo 安装帮助</a></li>
+<li>用手机自带的「文件管理」点开 APK，确认名称为「霁音」再安装。若提示当前来源无权安装，可在设置搜索「安装未知应用」，只为此次打开文件的应用临时授权，安装完成后关闭。无需关闭系统安全扫描。</li>
 <li>联网打开「霁音」，点「开始听」。首次播放可能询问通知权限，建议允许，方便查看播放状态。无需输入账号密码，也不申请通讯录、位置或麦克风权限。</li></ol>
-<p>安装包使用个人签名，未上架应用商店。<a href="https://www.vivo.com.cn/vivo/param/x300s">vivo X300s 的 OriginOS 6 基于 Android 16</a>。不同系统补丁的菜单名称可能略有不同。</p>
+<p>安装包使用个人签名，未上架应用商店。应用面向 Android 9 及以上的安卓手机；不同品牌与系统版本的菜单名称可能略有不同。</p>
 <table><tr><th>应用名</th><td>霁音</td><th>包名</th><td>cn.jiyin.player</td></tr><tr><th>版本</th><td>1.4.0（versionCode 5）</td><th>系统要求</th><td>Android 9+，目标 Android 15</td></tr><tr><th>安装包大小</th><td>${apk.length.toLocaleString('en-US')} 字节</td><th>权限</th><td>网络、通知、前台媒体播放、唤醒锁</td></tr></table>
 <small>安装包 SHA-256</small><code>${sha}</code></article>
 <article id="listen"><h2>02　从一首歌开始</h2>
@@ -64,9 +64,9 @@ footer{text-align:center;font-size:12px;color:#8676a8;padding:12px}
 <p>自动结果、手动选择和校时偏移按曲目保存在本机；点「恢复自动匹配」可清除当前歌曲的手选歌词，重新自动匹配。B 站直搜投稿会按 BV 号与分 P 保存。已收藏歌曲无需重新搜。</p></article>
 <article id="help"><h2>04　遇到问题</h2>
 <h3>没有声音、一直缓冲或提示音轨失败</h3><p>确认已联网，点播放键重试或换一个投稿版本；播放器会自动尝试 B 站备用音频地址。会员、登录、地区限制、下架内容或非公开投稿不保证可用。如果首页搜索也失败，可能是 B 站或曲库接口暂时限流、改版，稍后重试；平台改接口时可能需要更新应用。</p>
-<h3>息屏后中断</h3><p>在设置中搜索「后台耗电管理」，检查「霁音」是否被限制。仅在确有中断时尝试允许后台高耗电，这会增加耗电。参见 <a href="https://bbs.vivo.com.cn/newbbs/thread/39045074?show_title=1">vivo 社区的电池设置示例</a>。不要在播放中强制停止应用。</p>
+<h3>息屏后中断</h3><p>在系统设置中搜索「电池优化」或「后台耗电管理」，检查「霁音」是否被限制。仅在确有中断时尝试允许后台运行或高耗电，这会增加耗电。不同品牌的入口不同。不要在播放中强制停止应用。</p>
 <h3>数据与网络</h3><p>仅在线串流，不提供离线下载、账号同步或广告。音频取自 B 站公开视频的 AAC 音轨，码率按平台返回值显示；曲库元数据请求优先发往酷狗音乐，未命中时回退网易云音乐；歌词检索会发往网易云、酷狗与 LRCLIB，封面请求发往对应内容分发服务。歌词等关键词会随搜索请求发给上述服务。</p><p>收藏、歌单、最近播放（最多 120 首）、手选歌词（最多 80 份）和校时保存在本机；清除应用数据或卸载会删除它们。以后升级请使用同一签名的安装包。</p>
-<p class="note"><strong>验证范围：</strong>1.3.0 已在 Android 16（API 36）模拟器验证安装与覆盖升级、真实联网搜索、B 站音源匹配与播放进度、换源（候选列表、切换后码率与进度保持、重启后记住手选音源、恢复自动匹配、直接打开投稿时的换源与还原）、后台媒体会话、自动与手动歌词、歌单及收藏。1.4.0 修复了换源面板的 BV 定位：已通过桌面真网络探测（输入其他投稿的 BV、带跟踪参数的视频链接、当前投稿的 BV 与短链均能定位并保留其他候选；无效 BV 与解析不了的短链给出提示）和界面自动化测试（定位成功与失败提示、恢复关键词检索）；1.4.0 未重新在模拟器或真机上逐项回归。未在 vivo X300s 真机逐项验证；模拟器未启用扬声器，因此没有做听感、音质或不同机型兼容性评价。请仅将公开可播放的内容用于个人聆听，遵守平台条款与当地法律。</p></article>
+<p class="note"><strong>验证范围：</strong>1.3.0 已在 Android 16（API 36）模拟器验证安装与覆盖升级、真实联网搜索、B 站音源匹配与播放进度、换源（候选列表、切换后码率与进度保持、重启后记住手选音源、恢复自动匹配、直接打开投稿时的换源与还原）、后台媒体会话、自动与手动歌词、歌单及收藏。1.4.0 修复了换源面板的 BV 定位：已通过桌面真网络探测（输入其他投稿的 BV、带跟踪参数的视频链接、当前投稿的 BV 与短链均能定位并保留其他候选；无效 BV 与解析不了的短链给出提示）和界面自动化测试（定位成功与失败提示、恢复关键词检索）；1.4.0 未重新在模拟器或真机上逐项回归。未在真机逐项验证；模拟器未启用扬声器，因此没有做听感、音质或不同机型兼容性评价。请仅将公开可播放的内容用于个人聆听，遵守平台条款与当地法律。</p></article>
 <article id="source"><h2>05　B 站音源档案 · 34 个账号</h2><p>点击名称可打开对应的 B 站主页核对。名单用于匹配时优先排序，全站检索仍可找到其他投稿者；收录不等于每条投稿都可用，也不证明投稿已获完整授权。</p>
 ${groups.map(([category,list])=>'<h3>'+category+'</h3><section>'+list.map(([name,id])=>'<a href="https://space.bilibili.com/'+id+'">'+name+'<small>UID '+id+'</small></a>').join('')+'</section>').join('')}
 <p>可在 B 站查看<a href="https://www.bilibili.com/blackboard/2021kuoyin-PC.html">索尼音乐中国与太合音乐的投稿记录</a>、<a href="https://www.bilibili.com/video/BV1364y1f7ry/">环球音乐中国的 MV</a>及<a href="https://www.bilibili.com/video/BV1s34y1K79R/">华研国际音乐的 MV</a>。</p></article>
