@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-打开 [Releases · 霁音 1.4.0](https://github.com/Iridiumw/JiYin/releases/tag/v1.4.0)，在 **Assets** 中下载 `JiYin-1.4.apk`（86,911 字节）。也可使用下载直链：<https://github.com/Iridiumw/JiYin/releases/download/v1.4.0/JiYin-1.4.apk>。
+打开 [Releases · 霁音 1.4.0](https://github.com/Iridiumw/JiYinMusic/releases/tag/v1.4.0)，在 **Assets** 中下载 `JiYin-1.4.apk`（86,911 字节）。也可使用下载直链：<https://github.com/Iridiumw/JiYinMusic/releases/download/v1.4.0/JiYin-1.4.apk>。
 
 安装步骤、限制与音源档案见仓库中的「霁音-使用说明.html」；同内容也可从 Release 的 `JiYin-1.4-guide.html` 下载后用浏览器离线打开。安卓 9 及以上可安装，首次安装需允许来源应用「安装未知应用」。
 
